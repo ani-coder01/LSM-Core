@@ -1,0 +1,9 @@
+build/
+*.exe
+*.obj
+kv_data/
+*.log
+__pycache__/
+.vscode/
+compile_flags.txt
+build_output*.txt
